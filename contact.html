@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Sangita Mailty</title>
+  <meta name="description" content="Get in touch with a BSc Biotechnology student from SVIMS, Kolkata for internship and research collaboration opportunities." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ── Navigation ── -->
+  <nav class="navbar" aria-label="Main navigation">
+    <div class="nav-logo">
+      <div class="logo-mark">S</div>
+      <span class="logo-text">Sangita Maity</span>
+    </div>
+    <ul class="nav-links" role="list">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="achievements.html">Achievements</a></li>
+      <li><a href="contact.html" class="active nav-cta">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- ── Page Hero ── -->
+  <section class="page-hero" aria-label="Page introduction">
+    <div class="breadcrumb" aria-label="Breadcrumb">
+      <a href="index.html">Home</a>
+      <span>/</span>
+      <span style="color:rgba(255,255,255,0.6);">Contact</span>
+    </div>
+    <h1>Get In Touch</h1>
+    <p>Open to internship opportunities, research collaborations, or just a conversation about biotechnology.</p>
+  </section>
+
+  <!-- ── Contact Section ── -->
+  <section class="section" aria-label="Contact information and form">
+    <div class="contact-grid">
+
+      <!-- Info Column -->
+      <div>
+        <div class="section-label">Reach Out</div>
+        <h2 class="section-title">Let's Connect</h2>
+        <div class="divider"></div>
+        <p style="color:var(--bio-gray); line-height:1.8; margin-bottom:2rem; font-size:0.95rem;">
+          Whether you're a researcher, fellow student, or organisation with internship opportunities — I'd love to connect. I'm always eager to learn, contribute, and grow in the field of biotechnology.
+        </p>
+
+        <div class="contact-info">
+          <div class="contact-item">
+            <div class="contact-icon" aria-hidden="true">📧</div>
+            <div>
+              <h4>Email</h4>
+              <p>san4545@gmail.com</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon" aria-hidden="true">📍</div>
+            <div>
+              <h4>Location</h4>
+              <p>Kolkata, West Bengal, India</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon" aria-hidden="true">🏫</div>
+            <div>
+              <h4>Institution</h4>
+              <p>Swami Vivekananda Institute of Modern Science</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon" aria-hidden="true">🧬</div>
+            <div>
+              <h4>Department</h4>
+              <p>B.Sc. in Biotechnology · 6th Semester · 2023–2027</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- What I'm open to -->
+        <div style="margin-top:2.5rem; background:var(--bio-light); border-radius:var(--radius-lg); padding:1.5rem;">
+          <h3 style="font-size:0.95rem; font-weight:700; color:var(--bio-deep); margin-bottom:1rem;">Currently Open To:</h3>
+          <ul style="display:flex; flex-direction:column; gap:0.6rem;">
+            <li style="display:flex; gap:0.75rem; font-size:0.88rem; color:var(--bio-gray);">
+              <span style="color:var(--bio-mint); font-weight:700;">→</span> Summer Internships in Biotech or Pharma
+            </li>
+            <li style="display:flex; gap:0.75rem; font-size:0.88rem; color:var(--bio-gray);">
+              <span style="color:var(--bio-mint); font-weight:700;">→</span> Research Assistant Positions
+            </li>
+            <li style="display:flex; gap:0.75rem; font-size:0.88rem; color:var(--bio-gray);">
+              <span style="color:var(--bio-mint); font-weight:700;">→</span> Online Collaborative Projects
+            </li>
+            <li style="display:flex; gap:0.75rem; font-size:0.88rem; color:var(--bio-gray);">
+              <span style="color:var(--bio-mint); font-weight:700;">→</span> Academic &amp; Scientific Discussions
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Form Column -->
+      <!-- <div>
+        <form class="contact-form" id="contactForm" novalidate aria-label="Contact form">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fname">First Name <span style="color:red;" aria-hidden="true">*</span></label>
+              <input type="text" id="fname" name="fname" placeholder="Your first name" required autocomplete="given-name" />
+            </div>
+            <div class="form-group">
+              <label for="lname">Last Name</label>
+              <input type="text" id="lname" name="lname" placeholder="Your last name" autocomplete="family-name" />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email Address <span style="color:red;" aria-hidden="true">*</span></label>
+            <input type="email" id="email" name="email" placeholder="your@email.com" required autocomplete="email" />
+          </div>
+
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <select id="subject" name="subject">
+              <option value="" disabled selected>Select a topic…</option>
+              <option value="internship">Internship Opportunity</option>
+              <option value="research">Research Collaboration</option>
+              <option value="academic">Academic Enquiry</option>
+              <option value="general">General Message</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="organisation">Organisation / Institution <span style="color:var(--bio-gray); font-weight:400;">(optional)</span></label>
+            <input type="text" id="organisation" name="organisation" placeholder="Where are you from?" autocomplete="organization" />
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message <span style="color:red;" aria-hidden="true">*</span></label>
+            <textarea id="message" name="message" placeholder="Tell me about your project, opportunity, or question…" required></textarea>
+          </div>
+
+          <button type="submit" class="btn-submit" id="submitBtn">Send Message →</button>
+          <p id="formStatus" style="margin-top:0.75rem; font-size:0.88rem; color:var(--bio-teal); display:none;" role="status" aria-live="polite"></p>
+        </form>
+      </div> -->
+
+    </div>
+  </section>
+
+  <!-- ── Map / Location Note ── -->
+  <section class="section-sm section-cream" aria-label="Location context">
+    <div style="display:grid; grid-template-columns:1fr 1fr; gap:3rem; align-items:center;">
+      <div>
+        <div class="section-label">Based In</div>
+        <h2 class="section-title">Kolkata, West Bengal</h2>
+        <div class="divider"></div>
+        <p style="color:var(--bio-gray); line-height:1.8; font-size:0.95rem;">
+          I am based in Kolkata, the cultural capital of India and home to a vibrant scientific and academic community. My college, Swami Vivekananda Institute of Modern Science, is located in this city.
+        </p>
+        <p style="color:var(--bio-gray); line-height:1.8; font-size:0.95rem; margin-top:0.75rem;">
+          I am available for remote collaborations, online internships, or opportunities within West Bengal and nearby regions.
+        </p>
+      </div>
+      <div style="background:linear-gradient(135deg,var(--bio-teal),var(--bio-deep)); border-radius:var(--radius-lg); padding:2.5rem; color:#fff; text-align:center;">
+        <div style="font-size:3rem; margin-bottom:1rem;">📍</div>
+        <h3 style="font-family:var(--ff-display); font-size:1.3rem; margin-bottom:0.5rem;">Kolkata, India</h3>
+        <p style="color:rgba(255,255,255,0.65); font-size:0.88rem;">West Bengal · IST (UTC +5:30)</p>
+        <div style="margin-top:1.25rem; display:flex; flex-direction:column; gap:0.5rem; font-size:0.85rem; color:rgba(255,255,255,0.7);">
+          <span>🏫 SVIMS — Local Campus</span>
+          <span>🌐 Available for Remote Work</span>
+          <span>✈️ Open to Relocation for Internship</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Footer ── -->
+  <footer aria-label="Site footer">
+    <div>
+      <div class="footer-logo">Sangita Mailty</div>
+      <p>B.Sc. Biotechnology student passionate about science, research, and life sciences.</p>
+    </div>
+    <div>
+      <h4>Quick Links</h4>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Me</a>
+        <a href="achievements.html">Achievements</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+    <div>
+      <h4>Contact Info</h4>
+      <p>📧 san4545@gmail.com</p>
+      <p>📍 Kolkata, West Bengal, India</p>
+      <p>🏫 SVIMS, Batch 2023–2027</p>
+    </div>
+  </footer>
+  <div class="footer-bottom">
+    <p>© 2026 Sangita Mailty · B.Sc. Biotechnology · Swami Vivekananda Institute of Modern Science</p>
+  </div>
+
+  <script>
+    document.getElementById('contactForm').addEventListener('submit', function (e) {
+      e.preventDefault();
+      const fname = document.getElementById('fname').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const message = document.getElementById('message').value.trim();
+      const statusEl = document.getElementById('formStatus');
+      const btn = document.getElementById('submitBtn');
+
+      if (!fname || !email || !message) {
+        statusEl.style.color = '#e53e3e';
+        statusEl.textContent = '⚠ Please fill in all required fields.';
+        statusEl.style.display = 'block';
+        return;
+      }
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+        statusEl.style.color = '#e53e3e';
+        statusEl.textContent = '⚠ Please enter a valid email address.';
+        statusEl.style.display = 'block';
+        return;
+      }
+
+      btn.textContent = 'Sending…';
+      btn.disabled = true;
+
+      setTimeout(() => {
+        statusEl.style.color = 'var(--bio-teal)';
+        statusEl.textContent = '✅ Thank you! Your message has been received. I'll get back to you soon.';
+        statusEl.style.display = 'block';
+        btn.textContent = 'Message Sent ✓';
+        btn.style.background = 'var(--bio-mint)';
+      }, 1200);
+    });
+  </script>
+
+</body>
+</html>
